@@ -1,4 +1,5 @@
-NOTE: Due to limitations, sub-biomes cannot have spawn weights configured!
+> [!IMPORTANT]
+> ### Due to limitations, sub-biomes cannot have spawn weights configured!
 
 # Autumnal Oak Forest Hills
 
