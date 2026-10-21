@@ -10,7 +10,7 @@
 | Rainfall | 0.8     |
 | Temperature | 0.7     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Brown Autumnal Oak, Citrine Autumnal, Goldenrod Autumnal, Green Autumnal Oak, Japanese Maple, Orange Autumnal Oak, Purple Autumnal Oak, Red Autumnal Oak, Umber Autumnal, Vermillion Autumnal    |
 
 # Autumnal Oak Forest
 
@@ -24,7 +24,7 @@
 | Rainfall | 0.8     |
 | Temperature | 0.7     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Brown Autumnal Oak, Green Autumnal Oak, Orange Autumnal Oak, Purple Autumnal Oak, Red Autumnal Oak    |
 
 # Cliffs
 
@@ -38,7 +38,7 @@
 | Rainfall | 0.4     |
 | Temperature | 0.22     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | White Fir    |
 
 # Coniferous Forest
 
