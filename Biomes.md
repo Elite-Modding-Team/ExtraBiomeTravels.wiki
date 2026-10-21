@@ -5,10 +5,10 @@
 | Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.8 |
+| Height Variation| 0.2  |
+| Rainfall | 0.8     |
+| Temperature | 0.7     |
 | Unique Flora | -     |
 | Unique Trees | -    |
 
@@ -33,10 +33,10 @@
 | Biome Types  | Cold, Hills, Mountain, Snowy |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 4.5 |
+| Height Variation| 0.2  |
+| Rainfall | 0.4     |
+| Temperature | 0.22     |
 | Unique Flora | -     |
 | Unique Trees | -    |
 
@@ -47,12 +47,12 @@
 | Biome Types  | Cold, Coniferous, Forest  |
 | Climate Group   | Cool  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.3 |
+| Height Variation| 0.2  |
+| Rainfall | 0.5     |
+| Temperature | 0.45     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Douglas Fir, White Fir    |
 
 # Cypress Forest
 
@@ -66,7 +66,7 @@
 | Rainfall | 0.8     |
 | Temperature | 0.7     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Birch, Cypress    |
 
 # Cypress Swampland
 
@@ -257,10 +257,10 @@
 | Biome Types  | Cold, Coniferous, Forest, Snowy  |
 | Climate Group   | Icy  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.3 |
+| Height Variation| 0.2  |
+| Rainfall | 0.5     |
+| Temperature | -0.25     |
 | Unique Flora | -     |
 | Unique Trees | -    |
 
