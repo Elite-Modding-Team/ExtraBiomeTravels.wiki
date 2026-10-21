@@ -2,6 +2,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -15,6 +16,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -28,6 +30,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Cold, Hills, Mountain, Snowy |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
@@ -41,6 +44,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Cold, Coniferous, Forest  |
 | Climate Group   | Cool  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -54,6 +58,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
@@ -67,6 +72,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Lush, Wet, Swamp |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -80,6 +86,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Lush, Plains, Wet  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -93,6 +100,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Cold, Hills, Mountain, Snowy  |
 | Climate Group   | Icy  |
 | Default Weight   | 3   |
 | Height  | - |
@@ -106,6 +114,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Hot, Jungle, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -119,6 +128,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Plains, Sparse  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -132,6 +142,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Cold, Hills, Mountain  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
@@ -145,6 +156,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dry, Hot, Plains, Savanna |
 | Climate Group   | Desert / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -158,6 +170,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Jungle, Lush, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -171,6 +184,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dead, Dry, Hot, Sandy |
 | Climate Group   | Desert  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -184,6 +198,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dry, Hot, Hills, Sparse |
 | Climate Group   | Desert  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -197,6 +212,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dry, Hot, Mesa, Mountain |
 | Climate Group   | Desert  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -210,6 +226,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Hills, Plains, Sparse  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -223,6 +240,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Hills, Lush, Sparse |
 | Climate Group   | Cool  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -236,6 +254,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Cold, Coniferous, Forest, Snowy  |
 | Climate Group   | Icy  |
 | Default Weight   | 5   |
 | Height  | - |
@@ -249,6 +268,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dense, Forest  |
 | Climate Group   | Warm  |
 | Default Weight   | 3   |
 | Height  | - |
@@ -262,6 +282,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dead, Dry, Hot, Sparse, Wasteland |
 | Climate Group   | Desert  |
 | Default Weight   | 4   |
 | Height  | - |
@@ -275,6 +296,7 @@
 
 | |  |
 |:------------:|:------------------------:|
+| Biome Types  | Dry, Forest, Plains  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
