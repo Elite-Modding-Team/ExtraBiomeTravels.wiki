@@ -19,10 +19,10 @@
 | Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.1 |
+| Height Variation| 0.2  |
+| Rainfall | 0.8     |
+| Temperature | 0.7     |
 | Unique Flora | -     |
 | Unique Trees | -    |
 
@@ -61,10 +61,10 @@
 | Biome Types  | Dense, Forest  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.1 |
+| Height Variation| 0.2  |
+| Rainfall | 0.8     |
+| Temperature | 0.7     |
 | Unique Flora | -     |
 | Unique Trees | -    |
 
