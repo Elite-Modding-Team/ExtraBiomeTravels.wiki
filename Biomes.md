@@ -3,7 +3,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -16,7 +16,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -29,7 +29,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -42,7 +42,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -55,7 +55,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -68,7 +68,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -81,7 +81,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -94,7 +94,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -107,7 +107,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -120,7 +120,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -133,7 +133,20 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 3   |
+| Height  | - |
+| Height Variation| -  |
+| Rainfall | -     |
+| Temperature | -     |
+| Unique Flora | -     |
+| Unique Trees | -    |
+
+# Prairie
+
+| |  |
+|:------------:|:------------------------:|
+| Climate Group   | -  |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -146,7 +159,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -159,7 +172,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -172,7 +185,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -185,7 +198,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -198,7 +211,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -211,7 +224,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -224,7 +237,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -237,7 +250,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -250,7 +263,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -263,7 +276,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Climate Group   | -  |
-| Default Weight   | -   |
+| Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
