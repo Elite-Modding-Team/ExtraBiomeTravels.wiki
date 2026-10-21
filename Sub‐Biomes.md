@@ -6,6 +6,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Base Biome | Autumnal Oak Forest  |
+| Biome Types | Dense, Forest, Hills  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -19,6 +20,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Cypress Forest  |
+| Biome Types | Dense, Forest, Hills  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -32,7 +34,8 @@
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Glacier  |
-| Default Weight   | N/A   |
+| Biome Types | Cold, Hills, Mountain, Snowy  |
+| Default Weight   | N/A  |
 | Height  | - |
 | Height Variation| -  |
 | Rainfall | -     |
@@ -45,6 +48,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Priarie  |
+| Biome Types | Dry, Hot, Plains, Savanna, Sparse |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -58,6 +62,7 @@
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Red Desert  |
+| Biome Types | Dry, Hills, Hot, Sandy, Sparse |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
