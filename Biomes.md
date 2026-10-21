@@ -72,7 +72,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Biome Types  | Lush, Wet, Swamp |
+| Biome Types  | Lush, Swamp, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
