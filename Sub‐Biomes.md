@@ -5,7 +5,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Base Biome | Autumnal Oak Forest  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -18,7 +18,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Base Biome   | Cypress Forest  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -31,7 +31,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Base Biome   | Glacier  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -44,7 +44,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Base Biome   | Priarie  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
@@ -57,7 +57,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Base Biome   | Red Desert  |
 | Default Weight   | N/A   |
 | Height  | - |
 | Height Variation| -  |
