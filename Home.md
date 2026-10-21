@@ -1,1 +1,1 @@
-Welcome to the ExtraBiomeTravels wiki!
+Welcome to the Extra Biome Travels wiki!
