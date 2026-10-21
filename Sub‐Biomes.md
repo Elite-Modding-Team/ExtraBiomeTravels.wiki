@@ -2,7 +2,7 @@
 > Due to limitations, sub-biomes cannot have spawn weights configured!
 
 # Autumnal Oak Forest Hills
-
+![Autumnal Grove](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/sub_biome/autumnal_oak_forest_hills.png)
 | |  |
 |:------------:|:------------------------:|
 | Base Biome | Autumnal Oak Forest  |
@@ -16,7 +16,7 @@
 | Unique Trees | Brown Autumnal Oak, Green Autumnal Oak, Orange Autumnal Oak, Purple Autumnal Oak, Red Autumnal Oak    |
 
 # Cypress Forest Hills
-
+![Autumnal Grove](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/sub_biome/cypress_forest_hills.png)
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Cypress Forest  |
@@ -30,7 +30,7 @@
 | Unique Trees | Birch, Cypress    |
 
 # Glacier Spikes
-
+![Autumnal Grove](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/sub_biome/glacier_spikes.png)
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Glacier  |
@@ -44,7 +44,7 @@
 | Unique Trees | N/A    |
 
 # Prairie Shrublands
-
+![Autumnal Grove](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/sub_biome/prairie_shrubland.png)
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Priarie  |
@@ -58,7 +58,7 @@
 | Unique Trees | Brown Autumnal Oak, Orange Autumnal Oak, Wattle, Yellow Autumnal Oak    |
 
 # Wooded Red Desert
-
+![Autumnal Grove](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/sub_biome/wooded_red_desert.png)
 | |  |
 |:------------:|:------------------------:|
 | Base Biome   | Red Desert  |
