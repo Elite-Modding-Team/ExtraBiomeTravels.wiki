@@ -122,7 +122,7 @@
 | Rainfall | 0.9     |
 | Temperature | 0.95     |
 | Unique Flora | -     |
-| Unique Trees | Jungle, Rainbow Eucalyptus, Scalewood    |
+| Unique Trees | Jungle, Oak |
 
 # Maple Shrublands
 
@@ -131,12 +131,12 @@
 | Biome Types  | Plains, Sparse  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.1 |
+| Height Variation| 0.05  |
+| Rainfall | 0.6     |
+| Temperature | 0.4     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Green Oak, Japanese Maple, Purple Oak, Red Oak    |
 
 # Mountainous Crag
 
@@ -145,12 +145,12 @@
 | Biome Types  | Cold, Hills, Mountain  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 2.0 |
+| Height Variation| 0.8  |
+| Rainfall | 0.2     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | N/A    |
 
 # Prairie
 
@@ -159,12 +159,12 @@
 | Biome Types  | Dry, Hot, Plains, Savanna |
 | Climate Group   | Desert / Warm  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.01 |
+| Height Variation| 0.05  |
+| Rainfall | 0.7     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Wattle    |
 
 # Rainforest
 
@@ -173,12 +173,12 @@
 | Biome Types  | Dense, Jungle, Lush, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.4 |
+| Height Variation| 0.4  |
+| Rainfall | 0.9     |
+| Temperature | 0.95     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Jungle, Rainbow Eucalyptus, Scalewood    |
 
 # Red Desert
 
@@ -187,12 +187,12 @@
 | Biome Types  | Dead, Dry, Hot, Sandy |
 | Climate Group   | Desert  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.125 |
+| Height Variation| 0.05  |
+| Rainfall | 0.0     |
+| Temperature | 2.0     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | N/A    |
 
 # Red Rock Drylands
 
@@ -201,12 +201,12 @@
 | Biome Types  | Dry, Hot, Hills, Sparse |
 | Climate Group   | Desert  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.6 |
+| Height Variation| 0.5  |
+| Rainfall | 0.1     |
+| Temperature | 0.6     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Acacia, Wattle    |
 
 # Red Rock Ridge
 
@@ -215,12 +215,12 @@
 | Biome Types  | Dry, Hot, Mesa, Mountain |
 | Climate Group   | Desert  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 2.8 |
+| Height Variation| 0.4  |
+| Rainfall | 0.0     |
+| Temperature | 1.0     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | N/A    |
 
 # Rocky Plains
 
@@ -229,12 +229,12 @@
 | Biome Types  | Hills, Plains, Sparse  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.125 |
+| Height Variation| 0.15  |
+| Rainfall | 0.7     |
+| Temperature | 0.9     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Birch, Cypress    |
 
 # Rolling Hills
 
@@ -243,12 +243,12 @@
 | Biome Types  | Hills, Lush, Sparse |
 | Climate Group   | Cool  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.4 |
+| Height Variation| 0.3  |
+| Rainfall | 0.8     |
+| Temperature | 0.5     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Oak    |
 
 # Snowy Coniferous Forest
 
@@ -262,7 +262,7 @@
 | Rainfall | 0.5     |
 | Temperature | -0.25     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Douglas Fir, White Fir    |
 
 # Thicket
 
@@ -271,12 +271,12 @@
 | Biome Types  | Dense, Forest  |
 | Climate Group   | Warm  |
 | Default Weight   | 3   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.2 |
+| Height Variation| 0.3  |
+| Rainfall | 0.3     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Dark Oak, Oak    |
 
 # Wasteland
 
@@ -285,12 +285,12 @@
 | Biome Types  | Dead, Dry, Hot, Sparse, Wasteland |
 | Climate Group   | Desert  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
-| Unique Flora | -     |
-| Unique Trees | -    |
+| Height  | 0.1 |
+| Height Variation| 0.0  |
+| Rainfall | 0.0     |
+| Temperature | 2.0     |
+| Unique Flora | Dead Bush, Dead Grass     |
+| Unique Trees | N/A    |
 
 # Woodlands
 
@@ -299,9 +299,9 @@
 | Biome Types  | Dry, Forest, Plains  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.15 |
+| Height Variation| 0.05  |
+| Rainfall | 0.4     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Oak, Japanese Maple, Peach Sakura    |
