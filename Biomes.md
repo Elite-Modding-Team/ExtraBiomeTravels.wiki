@@ -2,7 +2,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -15,7 +15,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -28,7 +28,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
@@ -41,7 +41,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -54,7 +54,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
@@ -67,7 +67,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -80,7 +80,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -93,7 +93,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Icy  |
 | Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
@@ -106,7 +106,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -119,7 +119,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -132,7 +132,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
@@ -145,7 +145,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Desert / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -158,7 +158,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Warm  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -171,7 +171,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Desert  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -184,7 +184,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Desert  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -197,7 +197,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Desert  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -210,7 +210,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -223,7 +223,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -236,7 +236,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Icy  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
@@ -249,7 +249,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Warm  |
 | Default Weight   | 3   |
 | Height  | - |
 | Height Variation| -  |
@@ -262,7 +262,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Desert  |
 | Default Weight   | 4   |
 | Height  | - |
 | Height Variation| -  |
@@ -275,7 +275,7 @@
 
 | |  |
 |:------------:|:------------------------:|
-| Climate Group   | -  |
+| Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
 | Height  | - |
 | Height Variation| -  |
