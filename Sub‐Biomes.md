@@ -13,7 +13,7 @@
 | Rainfall | 0.8     |
 | Temperature | 0.7     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Brown Autumnal Oak, Green Autumnal Oak, Orange Autumnal Oak, Purple Autumnal Oak, Red Autumnal Oak    |
 
 # Cypress Forest Hills
 
