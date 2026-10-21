@@ -75,12 +75,12 @@
 | Biome Types  | Lush, Swamp, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | -0.2 |
+| Height Variation| 0.1  |
+| Rainfall | 0.9     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Bald Cypress, Oak (Swamp)    |
 
 # Flatlands
 
@@ -89,12 +89,12 @@
 | Biome Types  | Lush, Plains, Wet  |
 | Climate Group   | Cool / Warm  |
 | Default Weight   | 5   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | 0.02 |
+| Height Variation| 0.0  |
+| Rainfall | 0.7     |
+| Temperature | 0.8     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Oak    |
 
 # Glacier
 
@@ -103,12 +103,12 @@
 | Biome Types  | Cold, Hills, Mountain, Snowy  |
 | Climate Group   | Icy  |
 | Default Weight   | 3   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
-| Unique Flora | -     |
-| Unique Trees | -    |
+| Height  | 4.5 |
+| Height Variation| 0.1  |
+| Rainfall | 0.4     |
+| Temperature | -0.25     |
+| Unique Flora | N/A     |
+| Unique Trees | N/A    |
 
 # Lush Jungle
 
@@ -117,12 +117,12 @@
 | Biome Types  | Dense, Hot, Jungle, Wet |
 | Climate Group   | Warm  |
 | Default Weight   | 4   |
-| Height  | - |
-| Height Variation| -  |
-| Rainfall | -     |
-| Temperature | -     |
+| Height  | -0.1 |
+| Height Variation| 0.45  |
+| Rainfall | 0.9     |
+| Temperature | 0.95     |
 | Unique Flora | -     |
-| Unique Trees | -    |
+| Unique Trees | Jungle, Rainbow Eucalyptus, Scalewood    |
 
 # Maple Shrublands
 
