@@ -136,7 +136,7 @@
 | Rainfall | 0.6     |
 | Temperature | 0.4     |
 | Unique Flora | -     |
-| Unique Trees | Green Autumnal Oak, Japanese Maple, Purple Autumnal Oak, Red Autumnal Oak    |
+| Unique Trees | Green Autumnal Oak, Japanese Maple Shrub, Purple Autumnal Oak, Red Autumnal Oak    |
 
 # Mountainous Crag
 ![Mountainous Crag](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/mountainous_crag.png)
