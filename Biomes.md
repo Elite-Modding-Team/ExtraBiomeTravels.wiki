@@ -152,6 +152,20 @@
 | Unique Flora | -     |
 | Unique Trees | N/A    |
 
+# Plains Plateau
+![Plains Plateau](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/plains_plateau.png)
+| |  |
+|:------------:|:------------------------:|
+| Biome Types  | Hills, Hot, Mountains, Plains  |
+| Climate Group   | Cool / Warm  |
+| Default Weight   | 3   |
+| Height  | 1.6 |
+| Height Variation| 0.0  |
+| Rainfall | 0.2     |
+| Temperature | 0.8     |
+| Unique Flora | -     |
+| Unique Trees | Oak    |
+
 # Prairie
 ![Prairie](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/prairie.png)
 | |  |
