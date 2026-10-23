@@ -69,4 +69,4 @@
 | Rainfall | 0.0     |
 | Temperature | 2.0     |
 | Unique Flora | -     |
-| Unique Trees | Acacia    |
+| Unique Trees | Acacia, Wattle    |
