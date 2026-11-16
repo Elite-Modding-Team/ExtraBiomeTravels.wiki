@@ -138,6 +138,20 @@
 | Unique Flora | -     |
 | Unique Trees | Green Autumnal Oak, Japanese Maple Shrub, Purple Autumnal Oak, Red Autumnal Oak    |
 
+# Marshy Wetlands
+![Marshy Wetlands](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/marshy_wetlands.png)
+| |  |
+|:------------:|:------------------------:|
+| Biome Types  | Swamp, Wet |
+| Climate Group   | Warm  |
+| Default Weight   | 2   |
+| Height  | -0.1 |
+| Height Variation| 0.0  |
+| Rainfall | 0.9     |
+| Temperature | 0.8     |
+| Unique Flora | -     |
+| Unique Trees | Oak (Swamp)    |
+
 # Mountainous Crag
 ![Mountainous Crag](https://github.com/Elite-Modding-Team/ExtraBiomeTravels/blob/main/docs/wiki/mountainous_crag.png)
 | |  |
