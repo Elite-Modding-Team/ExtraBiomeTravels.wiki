@@ -144,7 +144,7 @@
 |:------------:|:------------------------:|
 | Biome Types  | Swamp, Wet |
 | Climate Group   | Warm  |
-| Default Weight   | 2   |
+| Default Weight   | 3   |
 | Height  | -0.1 |
 | Height Variation| 0.0  |
 | Rainfall | 0.9     |
